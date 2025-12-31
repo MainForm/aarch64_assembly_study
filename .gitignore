@@ -129,4 +129,7 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 
+# makefile
+build
+
 # End of https://www.toptal.com/developers/gitignore/api/macos,linux,windows,visualstudiocode,assembler,c++,cmake
